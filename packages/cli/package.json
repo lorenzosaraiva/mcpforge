@@ -34,10 +34,10 @@
   },
   "devDependencies": {
     "@mcpforge/core": "2.0.0-rc.1",
-    "@modelcontextprotocol/sdk": "^1.32.1",
-    "@types/node": "^26.6.5",
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "@types/node": "^26.6.12",
     "tsup": "^9.0.0",
-    "tsx": "^4.23.15",
-    "typescript": "^7.0.2"
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
   }
 }
